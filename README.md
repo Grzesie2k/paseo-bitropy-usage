@@ -1,5 +1,7 @@
 # paseo-bitropy-usage
 
+> **Archived.** This plugin has moved into [paseo-opencode-usage](https://github.com/Grzesie2k/paseo-opencode-usage), which combines the Bitropy, GitHub Copilot and LiteLLM usage sources in one plugin. Please use that repository instead.
+
 A [Paseo](https://paseo.sh) plugin that shows your Bitropy router budget for OpenCode in the Usage panel.
 
 ## What it shows
