@@ -1,6 +1,6 @@
 # paseo-bitropy-usage
 
-A [Paseo](https://paseo.sh) plugin that shows your Bitropy router budget in the Usage panel.
+A [Paseo](https://paseo.sh) plugin that shows your Bitropy router budget for OpenCode in the Usage panel.
 
 ## What it shows
 
